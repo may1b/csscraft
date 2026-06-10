@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>CSSCraft — first-person Minecraft in CSS</title>
+</head>
+<body>
+
+<div id="sky">
+  <div id="stars"></div><div id="sun"></div><div id="moon"></div>
+  <div class="cloud c1"></div><div class="cloud c2"></div><div class="cloud c3"></div>
+</div>
+
+<div id="viewport"><div id="scene"></div></div>
+
+<div id="vignette"></div>
+<div id="waterTint"></div>
+<div id="crosshair"></div>
+<div id="hud"></div>
+<div id="hotbar"></div>
+<div id="toast"></div>
+<div id="flash"></div>
+
+<div id="touchui">
+  <div id="joyZone"><div id="joyKnob"></div></div>
+  <div class="tbtn" id="btnJump">JUMP</div>
+  <div class="tbtn" id="btnMine">MINE</div>
+  <div class="tbtn" id="btnPlace">PLACE</div>
+</div>
+<button id="btnMenu">≡</button>
+
+<div id="menu">
+  <div class="panel">
+    <h1>CSSCRAFT</h1>
+    <div class="sub">First-person Minecraft built entirely from CSS 3D transforms &amp; gradients. No WebGL, no canvas, no images.</div>
+    <button class="btn primary" id="btnPlay">▶ Play</button>
+    <button class="btn" id="btnGen">🌍 New random world</button>
+    <button class="btn" id="btnFlat">▭ Flat world</button>
+    <button class="btn" id="btnDay">🌙 Toggle night</button>
+    <button class="btn" id="btnSound">🔊 Sound: on</button>
+    <div class="keys" id="deskKeys">
+      <b>W A S D</b> walk &nbsp; <b>Mouse</b> look<br>
+      <b>Space</b> jump / swim up &nbsp; <b>Shift</b> sprint<br>
+      <b>Left click</b> mine (punch TNT to ignite it!)<br>
+      <b>Right click</b> place block &nbsp; <b>Middle</b> pick block<br>
+      <b>1–9 / wheel</b> hotbar &nbsp; <b>N</b> night &nbsp; <b>Ctrl+Z</b> undo &nbsp; <b>Esc</b> menu
+    </div>
+    <div class="keys" id="touchKeys" style="display:none">
+      <b>Left stick</b> walk &nbsp; <b>Drag screen</b> look around<br>
+      <b>MINE</b> / <b>PLACE</b> act on the block in the crosshair<br>
+      Punching TNT ignites it. <b>≡</b> opens this menu.
+    </div>
+  </div>
+</div>
+
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>
